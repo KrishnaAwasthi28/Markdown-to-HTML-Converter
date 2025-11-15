@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Markdown to HTML Converter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ===== NAVBAR ===== -->
+  <nav>
+    <h1>📝 Markdown → HTML Converter</h1>
+    <div class="nav-btns">
+      <button id="copyBtn">Copy HTML</button>
+      <button id="downloadBtn">Download HTML</button>
+    </div>
+  </nav>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <div class="container">
+    <div class="panel">
+      <h2>Markdown Editor</h2>
+      <textarea id="markdown" placeholder="Type your Markdown text here..."># Welcome!
+
+This is a **Markdown to HTML Converter** ✨
+
+- Supports **bold**, *italic*, `code`
+- Create links: [Google](https://google.com)
+- Add images: ![Sample](https://via.placeholder.com/150)
+
+```js
+console.log("Hello, Markdown!");
+  </textarea>
+</div>
+
+<div class="panel">
+  <h2>HTML Preview</h2>
+  <div class="preview" id="preview"></div>
+</div>
+</div> <script src="script.js"></script> </body> </html> ```
